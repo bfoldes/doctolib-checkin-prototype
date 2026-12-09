@@ -6,5 +6,7 @@
   https://bfoldes.github.io/doctolib-checkin-prototype/
 - **Test mode** (for testers, state switcher hidden):
   https://bfoldes.github.io/doctolib-checkin-prototype/test/
+- **iPhone version** (screen only, without the prototype's own frame, for placing inside an iPhone mockup):
+  https://bfoldes.github.io/doctolib-checkin-prototype/iphone/
 
-Both links show the same prototype (`index.html`). The test link adds `?test` to the address, which hides the state switcher.
+All links show the same prototype (`index.html`). The test link adds `?test` to the address, which hides the state switcher. The iPhone link adds `?test&frameless`, which also removes the prototype's own border and rounded corners.

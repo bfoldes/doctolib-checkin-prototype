@@ -218,9 +218,17 @@ a{color:var(--brand)}
 .own-when .field-err{margin:6px 0 0;color:var(--error);font-size:16px;font-weight:500}
 .toast.saved{margin:10px 0 0}
 .list-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+/* ?frameless: screen only, no border, corners or page padding, for placing inside an iPhone mockup */
+html.frameless body{background:transparent}
+html.frameless .layout{padding:0;gap:0}
+html.frameless .proto{display:none}
+html.frameless .phone{border:0;border-radius:0}
+html.frameless .sr-only{top:0;left:0}
 </style>
 <!-- Portfolio embed: add ?embed to the link to show the prototype on a dark background -->
 <script>try{ if(new URLSearchParams(location.search).has("embed")) document.documentElement.style.setProperty("--bg","#1F1F1F"); }catch(e){}</script>
+<!-- iPhone mockup: add ?frameless to the link to show only the screen, without the prototype's own frame -->
+<script>try{ if(new URLSearchParams(location.search).has("frameless")) document.documentElement.classList.add("frameless"); }catch(e){}</script>
 </head>
 <body>
 
